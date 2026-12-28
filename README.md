@@ -66,13 +66,13 @@
 
 **Windows-Desktop-Anwendung zur automatischen Hintergrund-Konvertierung von Google Sheets in Microsoft Excel (`.xlsx`) mit 100% Formatierungstreue.**
 
-- **100% Formatierungserhalt**: Direkter Export ueber die Google Spreadsheets Engine nach OpenXML `.xlsx` bewahrt Schriftarten, Zellfarben, Formeln, Rahmen und verbundene Bereiche exakt.
-- **Unterstuetzung fuer .gsheet-Dateien und Links**: Automatische Extraktion der `doc_id` aus lokalen `.gsheet`-JSON-Dateien (Google Drive Desktop) sowie direkten Google Sheets URLs.
+- **100% Formatierungserhalt**: Direkter Export über die Google Spreadsheets Engine nach OpenXML `.xlsx` bewahrt Schriftarten, Zellfarben, Formeln, Rahmen und verbundene Bereiche exakt.
+- **Unterstützung für .gsheet-Dateien und Links**: Automatische Extraktion der `doc_id` aus lokalen `.gsheet`-JSON-Dateien (Google Drive Desktop) sowie direkten Google Sheets URLs.
 - **Zwei automatische Exportmodi**: Regelmaessige Aktualisierung nach Minutenintervall oder taeglicher Export zu festen Uhrzeiten (z. B. `09:00, 14:00, 18:00`).
 - **System-Tray und Einzelinstanzschutz**: Minimieren in den Windows-Infobereich per NotifyIcon mit Schnellkonvertierung, Countdown und Schutz durch globale `Mutex`- und `EventWaitHandle`-Sperren.
-- **Atomares Ueberschreiben und private Tabellen**: Sicheres Schreiben ueber temporaere Pufferdateien, Windows-Autostart per Registry sowie optionaler Cookie- / Session-Token-Support fuer Google Workspace.
+- **Atomares Ueberschreiben und private Tabellen**: Sicheres Schreiben über temporaere Pufferdateien, Windows-Autostart per Registry sowie optionaler Cookie- / Session-Token-Support für Google Workspace.
 
-Laden Sie `Setup.exe` oder `Portable.zip` aus den Releases herunter, starten Sie `StormAutoFormat.exe` und waehlen Sie die `.gsheet`-Quelle, die `.xlsx`-Zieldatei sowie den Zeitplan.
+Laden Sie `Setup.exe` oder `Portable.zip` aus den Releases herunter, starten Sie `StormAutoFormat.exe` und wählen Sie die `.gsheet`-Quelle, die `.xlsx`-Zieldatei sowie den Zeitplan.
 
 </div>
 
